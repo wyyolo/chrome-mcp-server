@@ -1,0 +1,42 @@
+{
+  "name": "chrome-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server 连接 Claude Code 与 Chrome/Edge 浏览器，支持页面截图、Console 日志采集、网络请求监控、DOM 查询与页面交互",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "chrome-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "test": "node --experimental-vm-modules --no-warnings dist/test.js",
+    "test:connection": "node dist/test-connection.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "chrome",
+    "edge",
+    "cdp",
+    "devtools",
+    "claude-code",
+    "browser",
+    "debug"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "chrome-remote-interface": "^0.33.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
