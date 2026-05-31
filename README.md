@@ -129,7 +129,7 @@ chrome-mcp-server/
 
 ```bash
 # 1. 进入项目目录
-cd /Users/wyyolo/Documents/chrome-mcp-server
+cd chrome-mcp-server
 
 # 2. 安装依赖
 npm install
@@ -305,7 +305,7 @@ mkdir -p ~/Documents/my-project/.claude
     "chrome": {
       "command": "node",
       "args": [
-        "/Users/wyyolo/Documents/chrome-mcp-server/dist/index.js"
+        "/path/to/chrome-mcp-server/dist/index.js"
       ],
       "env": {
         "CHROME_DEBUG_PORT": "9222",
@@ -317,7 +317,7 @@ mkdir -p ~/Documents/my-project/.claude
 }
 ```
 
-> ⚠️ `args` 中的路径必须使用**绝对路径**。将 `wyyolo` 替换为你的 macOS 用户名。
+> ⚠️ `args` 中的路径必须使用**绝对路径**。将 `/path/to/chrome-mcp-server` 替换为你克隆项目后的实际路径。
 
 ### 全局配置（所有项目生效）
 
@@ -329,7 +329,7 @@ mkdir -p ~/Documents/my-project/.claude
     "chrome": {
       "command": "node",
       "args": [
-        "/Users/wyyolo/Documents/chrome-mcp-server/dist/index.js"
+        "/path/to/chrome-mcp-server/dist/index.js"
       ]
     }
   }
